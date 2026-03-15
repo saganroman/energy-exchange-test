@@ -9,8 +9,8 @@ A simple REST API for creating and updating company information with **data vers
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
-cd <project-folder>
+git clone https://github.com/saganroman/energy-exchange-test.git
+cd energy-exchange-test
 ```
 
 2. Create the `.env` file:
