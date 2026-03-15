@@ -59,9 +59,9 @@ JSON parameters:
 
 ```json
 {
-    "name": "Ukrainian Energy Exchange LLC",
-    "edrpou": "37027819",
-    "address": "01001, Kyiv, Khreshchatyk St, 44"
+    "name": "Company",
+    "edrpou": "12345678",
+    "address": "01001, Kyiv, Vesela St, 44"
 }
 ```
 
@@ -89,16 +89,16 @@ Returns all versions of the company. JSON Resource format:
   "data": [
     {
       "version": 1,
-      "name": "Ukrainian Energy Exchange LLC",
-      "edrpou": "37027819",
-      "address": "01001, Kyiv, Khreshchatyk St, 44",
+      "name": "Company",
+      "edrpou": "12345678",
+      "address": "01001, Kyiv, Vesela St, 44",
       "created_at": "2026-03-15 18:02:08"
     },
     {
       "version": 2,
-      "name": "Ukrainian Energy Exchange LLC",
-      "edrpou": "37027819",
-      "address": "01001, Kyiv, Khreshchatyk St, 44, 2nd floor",
+      "name": "Company",
+      "edrpou": "12345678",
+      "address": "01001, Kyiv, Vesela St, 44, 2nd floor",
       "created_at": "2026-03-15 18:05:10"
     }
   ]
