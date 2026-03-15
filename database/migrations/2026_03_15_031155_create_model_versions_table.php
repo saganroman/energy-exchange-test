@@ -10,13 +10,15 @@ return new class extends Migration {
      */
     public function up(): void
     {
-        Schema::create('company_versions', function (Blueprint $table) {
+        Schema::create('model_versions', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('company_id')->constrained()->onDelete('cascade');
-            $table->unsignedInteger('version');
-            $table->string('name', 256);
-            $table->string('edrpou', 10);
-            $table->text('address');
+
+            $table->morphs('versionable');
+
+            $table->integer('version');
+
+            $table->json('data');
+
             $table->timestamps();
         });
     }
@@ -26,6 +28,6 @@ return new class extends Migration {
      */
     public function down(): void
     {
-        Schema::dropIfExists('company_versions');
+        Schema::dropIfExists('model_versions');
     }
 };

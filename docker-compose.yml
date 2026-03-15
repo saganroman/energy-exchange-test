@@ -6,11 +6,12 @@ services:
       context: .
       dockerfile: Dockerfile
     image: laravel-app
-    container_name: laravel-app
+    container_name: exchange-app
     restart: unless-stopped
     working_dir: /var/www
     volumes:
       - ./:/var/www
+      - ./docker/php/xdebug.ini:/usr/local/etc/php/conf.d/xdebug.ini
     ports:
       - "8000:8000"
     depends_on:
@@ -26,8 +27,8 @@ services:
     container_name: laravel-db
     restart: unless-stopped
     environment:
-      MYSQL_DATABASE: exchange
-      MYSQL_USER: exchange
+      MYSQL_DATABASE: laravel
+      MYSQL_USER: laravel
       MYSQL_PASSWORD: secret
       MYSQL_ROOT_PASSWORD: secret
     ports:
